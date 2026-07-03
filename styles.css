@@ -57,6 +57,8 @@ p  { font-size: 1rem; line-height: 1.6; }
     height: 60px;
     border: 1px solid #ddd;
     z-index: 1000;
+    opacity: 0.95;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
 }
 
 .nav-bar {
@@ -535,5 +537,29 @@ footer p {
     #contact form {
         width: 100%;
         max-width: 600px;
+    }
+}
+
+/*desktop*/
+@media (min-width: 1024px) {
+
+    html { font-size: 18px; }
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.5rem; }
+    h3 { font-size: 1.75rem; }
+
+    /*hero section*/
+    #hero-section {
+        background-attachment: fixed;
+    }
+
+    /*about us section*/
+    #about-us p {
+        max-width: 770px;
+    }
+
+    /*contact section*/
+    #contact form {
+        max-width: 700px;
     }
 }
