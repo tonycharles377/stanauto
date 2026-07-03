@@ -324,12 +324,6 @@ footer p {
     text-align: center;
 }
 
-/*footer .bottom {
-    position: absolute;
-    bottom: 0;
-    text-align: center;
-}*/
-
 .socials-icon-container {
     text-align: center;
 }
@@ -528,5 +522,18 @@ footer p {
         font-size: 1.2rem;
         margin-top: 10px;
         font-weight: bold;
+    }
+
+    /*contact section*/
+    #contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 30px;
+    }
+
+    #contact form {
+        width: 100%;
+        max-width: 600px;
     }
 }
