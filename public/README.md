@@ -53,10 +53,12 @@ In the planned Express setup, server code, database files, and environment confi
 
 There is no dependency installation or build command for the static site.
 
-1. Open the repository in VS Code.
-2. Open `public/index.html` in a browser, or use a local static HTTP server such as the VS Code Live Server extension.
+1. Clone the repository and open the cloned repository folder in VS Code.
+2. Install the **Live Server** extension if it is not already installed.
+3. Open `public/index.html` in VS Code, then click **Go Live** in the status bar.
+4. In your browser, go to (or paste into the address bar) `http://127.0.0.1:5500/public/index.html`.
 
-Serving over HTTP is recommended: the page uses root-relative favicon paths, which may not resolve correctly when opening the HTML file directly with a `file://` URL. The Express server planned in Phase 2 will serve the `public/` directory.
+This URL assumes Live Server is serving the repository root on its default port (`5500`). If it selects a different port, use that port in the URL. The Express server planned in Phase 2 will serve the `public/` directory.
 
 ## Responsive layout
 
